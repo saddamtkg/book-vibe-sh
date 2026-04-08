@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: "Manrope", sans-serif;
+
+  --cursor-pointer: pointer;
+
+  --content-width: 1170px;
+}
+:root {
+  font-family: var(--font-sans);
+}
+html {
+  scroll-behavior: smooth;
+  /* পেজ স্ক্রলিং স্মুথ করার জন্য */
+}
+html {
+  scrollbar-gutter: stable;
+}
+@utility my-container {
+  max-width: var(--content-width);
+  margin-left: auto;
+  margin-right: auto;
+  width: 90%;
+}
+@utility c-text-color {
+  color: #131313;
+}
+@utility c-text-16 {
+  font-size: 16px;
+  line-height: 1.5em;
+}
+@utility c-text-14 {
+  font-size: 14px;
+}
+
+/* গ্লোবাল রিসেট — ছোট ও প্রেডিক্টেবল */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* প্যাডিং width এ ধরা */
+}

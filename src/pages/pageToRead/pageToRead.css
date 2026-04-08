@@ -1,0 +1,67 @@
+.page-to-read {
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.page-to-read__title {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+}
+
+.page-to-read__empty {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  display: flex;
+  min-height: 50vh;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  background-color: oklch(96.7% 0.003 264.542);
+}
+
+.page-to-read__empty-text {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+}
+
+.page-to-read__chart-card {
+  height: 480px;
+  border-radius: 1rem;
+  background-color: #f3f3f3;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.page-to-read__bar-path {
+  stroke: rgba(255, 255, 255, 0.85);
+  stroke-width: 1;
+}
+
+.page-to-read__bar-label {
+  fill: #1f2937;
+  font-size: 16px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.page-to-read__grid line {
+  stroke: #d1d5db;
+}
+
+.page-to-read__tick-x {
+  fill: #374151;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.page-to-read__tick-y {
+  fill: #6b7280;
+}
+
+.page-to-read__tooltip .recharts-default-tooltip {
+  border-radius: 12px;
+}
